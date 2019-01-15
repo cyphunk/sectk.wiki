@@ -1,3 +1,7 @@
+See current version at: [[https://github.com/cyphunk/JTAGenum/wiki/Embedded-Analysis]]. This version is no longer maintained.
+
+
+
 
 
 [[https://github.com/cyphunk/sectk/blob/master/docs/embedded_analysis_wiki/heckmeck 21.jpg|thumb|350px|''Photography of ceramics by [http://hannafuhrmann.net Hanna Fuhrmann] for [http://hekmek.squimp.com/ Hekmek exhibition] '']]
